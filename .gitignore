@@ -1,0 +1,5 @@
+.env
+chunks.pkl
+index.faiss
+__pycache__/
+.DS_Store
